@@ -339,12 +339,16 @@ Tulsi Devi Kairi School | 2018
 
 <h2 align="center">🔥 GitHub Contribution Streak</h2>
 
+<!-- ================= GITHUB CONTRIBUTION STREAK ================= -->
+
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
 <div align="center">
 
   <a href="https://git.io/streak-stats">
     <img
-      src="https://streak-stats.demolab.com/?user=YogeshKumar805&theme=default&hide_border=false&border_radius=8&background=FFFFFF&ring=F59E0B&fire=F59E0B&currStreakNum=24292F&sideNums=24292F&currStreakLabel=F59E0B&sideLabels=24292F&dates=6B7280&stroke=E5E7EB&sections=total%2Ccurrent%2Clongest&card_width=800&card_height=195&timezone=Asia%2FKolkata&short_numbers=false"
-      alt="Yogesh Kumar GitHub Total Contributions, Current Streak and Longest Streak"
+      src="https://streak-stats.demolab.com/?user=YogeshKumar805&theme=dark&hide_border=true&border_radius=8&background=0D1117&ring=F59E0B&fire=F59E0B&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=F59E0B&sideLabels=C9D1D9&dates=8B949E&stroke=0D1117&sections=total%2Ccurrent%2Clongest&card_width=800&card_height=195&timezone=Asia%2FKolkata&short_numbers=false"
+      alt="GitHub Contribution Streak"
       width="100%"
     />
   </a>
