@@ -225,7 +225,7 @@ I enjoy building practical AI-powered workflows, Retrieval-Augmented Generation 
 </div>
 
 - 🥇 Secured **Global Rank 55** in CodeChef Starters 125 (Rating: 1751).
-- 🔥 Maintained a **1,150+ day LeetCode streak** with **1,500+ problems solved**.
+- 🔥 Maintained a **1,250+ day LeetCode streak** with **1,500+ problems solved**.
 - 🏅 Achieved **All India Rank 20** in Coding Ninjas' Coding World Cup.
 - 💻 Completed a **1,100+ day DSA practice streak** on GeeksforGeeks.
 
@@ -289,25 +289,77 @@ Tulsi Devi Kairi School | 2018
 ---
 
 ## 📊 GitHub Analytics
+<!-- ================= GITHUB PROFILE TROPHIES ================= -->
+
+<h2 align="center">🏆 GitHub Profile Trophies</h2>
 
 <div align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=YogeshKumar805&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=7C3AED&text_color=C9D1D9" alt="GitHub Statistics"/>
-
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YogeshKumar805&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most Used Programming Languages"/>
+  <a href="https://github.com/ryo-ma/github-profile-trophy">
+    <img
+      src="https://github-profile-trophy-liard-delta.vercel.app/?username=YogeshKumar805&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1"
+      alt="Yogesh Kumar GitHub Trophies"
+      width="95%"
+    />
+  </a>
 </div>
+
+<br/>
+
+<!-- ================= GITHUB STATISTICS ================= -->
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
-  <img width="80%" src="https://github-readme-streak-stats.herokuapp.com/?user=YogeshKumar805&theme=tokyonight&hide_border=true&background=0D1117&ring=6C63FF&fire=FF9D00&currStreakLabel=58A6FF" alt="GitHub Contribution Streak"/>
+
+  <a href="https://github.com/YogeshKumar805">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api?username=YogeshKumar805&show_icons=true&include_all_commits=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&icon_color=7C3AED&text_color=C9D1D9"
+      alt="Yogesh Kumar GitHub Statistics"
+    />
+  </a>
+
+  <a href="https://github.com/YogeshKumar805">
+    <img
+      height="180"
+      src="https://github-stats-extended.vercel.app/api/top-langs/?username=YogeshKumar805&layout=compact&langs_count=8&hide_border=true&theme=tokyonight&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9"
+      alt="Most Used Programming Languages"
+    />
+  </a>
+
 </div>
+
+<br/>
+
+<!-- ================= CONTRIBUTION GRAPH ================= -->
+
+<h2 align="center">📈 Contribution Activity</h2>
 
 <div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=YogeshKumar805&bg_color=0D1117&color=58A6FF&line=6C63FF&point=FFFFFF&area=true&hide_border=true" alt="GitHub Activity Graph"/>
+
+  <img
+    width="95%"
+    src="https://github-readme-activity-graph.vercel.app/graph?username=YogeshKumar805&bg_color=0D1117&color=58A6FF&line=6C63FF&point=FFFFFF&area=true&hide_border=true"
+    alt="GitHub Contribution Activity"
+  />
+
 </div>
+
+<br/>
+
+<!-- ================= PROFILE FOOTER ================= -->
 
 <div align="center">
-  <img width="95%" src="https://github-profile-trophy.vercel.app/?username=YogeshKumar805&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1" alt="GitHub Profile Trophies"/>
-</div>
 
+  <h3>Thanks for visiting my GitHub Profile! 🚀</h3>
+
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:6C63FF,55:123B66,100:0B1020&height=120&section=footer"
+    width="100%"
+    alt="Profile Footer"
+  />
+
+</div>
 ---
 
 ## 🌟 What I'm Up To
