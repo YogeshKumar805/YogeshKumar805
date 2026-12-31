@@ -291,24 +291,6 @@ Tulsi Devi Kairi School | 2018
 ## 📊 GitHub Analytics
 <!-- ================= GITHUB PROFILE TROPHIES ================= -->
 
-<h2 align="center">🏆 GitHub Profile Trophies</h2>
-
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img
-      src="https://github-profile-trophy-liard-delta.vercel.app/?username=YogeshKumar805&theme=onestar&no-frame=true&no-bg=true&margin-w=8&row=1"
-      alt="Yogesh Kumar GitHub Trophies"
-      width="95%"
-    />
-  </a>
-</div>
-
-<br/>
-
-<!-- ================= GITHUB STATISTICS ================= -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
 <div align="center">
 
   <a href="https://github.com/YogeshKumar805">
@@ -331,9 +313,6 @@ Tulsi Devi Kairi School | 2018
 
 <br/>
 
-<!-- ================= CONTRIBUTION GRAPH ================= -->
-
-<h2 align="center">📈 Contribution Activity</h2>
 
 <!-- ================= GITHUB CONTRIBUTION STREAK ================= -->
 
