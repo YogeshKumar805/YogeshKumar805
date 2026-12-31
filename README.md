@@ -194,7 +194,7 @@ I enjoy building practical AI-powered workflows, Retrieval-Augmented Generation 
 
 ### 1. Freefall – AI-Powered Desktop Automation Agent
 
-**Python | Rust | Google Gemini API | WebSocket | Browser Automation | Windows UI Automation**
+`Python` `Rust` `Google Gemini API` `WebSocket` `Browser Automation` `Windows UI Automation`
 
 - Developed an AI-powered desktop automation agent integrating Google Gemini with a Python backend and Rust-based client for intelligent task execution.
 - Implemented browser automation workflows for LinkedIn job discovery, job evaluation, application form assistance, and supervised application processing.
