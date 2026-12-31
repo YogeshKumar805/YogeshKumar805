@@ -335,9 +335,6 @@ Tulsi Devi Kairi School | 2018
 <br/>
 
 
-<!-- ================= GITHUB CONTRIBUTION STREAK ================= -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
 
 <!-- ================= GITHUB CONTRIBUTION STREAK ================= -->
 
