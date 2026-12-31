@@ -192,12 +192,14 @@ I enjoy building practical AI-powered workflows, Retrieval-Augmented Generation 
 
 ## 🚀 Featured Projects
 
-### 1. PW Smart Setup
+### 1. Freefall – AI-Powered Desktop Automation Agent
 
-`React.js` `Node.js` `Express.js` `MongoDB` `Tailwind CSS` `AWS`
+**Python | Rust | Google Gemini API | WebSocket | Browser Automation | Windows UI Automation**
 
-- Developed a full-stack workflow automation platform for the PW Innovation Team to manage internal workflows, content pipelines, and productivity tools through a unified dashboard.
-- Implemented authentication, role-based access, and automated scheduling, improving operational efficiency by over 30%.
+- Developed an AI-powered desktop automation agent integrating Google Gemini with a Python backend and Rust-based client for intelligent task execution.
+- Implemented browser automation workflows for LinkedIn job discovery, job evaluation, application form assistance, and supervised application processing.
+- Built human-in-the-loop approval mechanisms, safety controls, and application tracking to ensure controlled and reliable automation.
+- Integrated real-time communication between the desktop client and backend using WebSockets, with support for hybrid AI and local execution workflows.
 
 ### 2. AI-Powered Brochure Generator
 
