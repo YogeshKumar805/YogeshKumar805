@@ -118,10 +118,31 @@ I enjoy building practical AI-powered workflows, Retrieval-Augmented Generation 
   <img src="https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white"/>
 </p>
 
-**Other Tools:** Git, Linux, Shell, Postman, Jupyter, VS Code
+<!-- ================= OTHER TOOLS ================= -->
 
-**Practices:** MLOps, Agile Development, Debugging, Testing, API Design, System Design
+<h3 align="center">🛠️ Other Tools & Technologies</h3>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
+  <img src="https://img.shields.io/badge/Shell-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Shell"/>
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman"/>
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
+</p>
+
+<!-- ================= ENGINEERING PRACTICES ================= -->
+
+<h3 align="center">⚙️ Engineering Practices & Core Concepts</h3>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/MLOps-6C63FF?style=for-the-badge&logo=mlflow&logoColor=white" alt="MLOps"/>
+  <img src="https://img.shields.io/badge/Agile_Development-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Agile Development"/>
+  <img src="https://img.shields.io/badge/Debugging-0E75B6?style=for-the-badge" alt="Debugging"/>
+  <img src="https://img.shields.io/badge/Testing-2F8D46?style=for-the-badge" alt="Testing"/>
+  <img src="https://img.shields.io/badge/API_Design-6C63FF?style=for-the-badge" alt="API Design"/>
+  <img src="https://img.shields.io/badge/System_Design-1F6FEB?style=for-the-badge" alt="System Design"/>
+</p>
 ---
 
 ## 💼 Professional Experience
